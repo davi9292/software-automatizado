@@ -1,0 +1,44 @@
+[
+  {
+    "nome": "Login correto",
+    "textoResultado": "Login realizado com sucesso! Bem-vindo(a), Administrador ACME.",
+    "esperado": "sucesso",
+    "passou": true,
+    "screenshot": "teste_01_login-correto.png"
+  },
+  {
+    "nome": "Senha incorreta",
+    "textoResultado": "E-mail ou senha inválidos.",
+    "esperado": "inválidos",
+    "passou": true,
+    "screenshot": "teste_02_senha-incorreta.png"
+  },
+  {
+    "nome": "E-mail vazio",
+    "textoResultado": "Preencha e-mail e senha antes de continuar.",
+    "esperado": "Preencha",
+    "passou": true,
+    "screenshot": "teste_03_e-mail-vazio.png"
+  },
+  {
+    "nome": "Senha vazia",
+    "textoResultado": "Preencha e-mail e senha antes de continuar.",
+    "esperado": "Preencha",
+    "passou": true,
+    "screenshot": "teste_04_senha-vazia.png"
+  },
+  {
+    "nome": "Tentativa de XSS no campo e-mail",
+    "textoResultado": "Input inválido detectado. Tente novamente.",
+    "esperado": "inválido",
+    "passou": true,
+    "screenshot": "teste_05_tentativa-de-xss-no-campo-e-mail.png"
+  },
+  {
+    "nome": "Tentativa de SQL Injection no campo e-mail",
+    "textoResultado": "Input inválido detectado. Tente novamente.",
+    "esperado": "inválido",
+    "passou": true,
+    "screenshot": "teste_06_tentativa-de-sql-injection-no-campo-e-mail.png"
+  }
+]

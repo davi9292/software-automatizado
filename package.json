@@ -1,0 +1,12 @@
+{
+  "name": "acme-digital-testes",
+  "version": "1.0.0",
+  "description": "Testes automatizados (Selenium) para as telas de Login/Cadastro da ACME Digital",
+  "main": "testeAutomatizado.js",
+  "scripts": {
+    "test": "node testeAutomatizado.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.23.0"
+  }
+}
