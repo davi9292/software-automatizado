@@ -1,0 +1,769 @@
+{
+  "id": "ca36265e-79ec-4176-b44a-5c45892ba520",
+  "version": "3.0",
+  "name": "software-automatizado",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "8ba7043f-f611-43b5-b842-43a6b946323b",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "80fc3025-dd2b-4e68-9eb2-c8bcd19d3a0f"
+      ],
+      "timeout": 30000
+    },
+    {
+      "id": "6ff6917a-5063-4ebb-bee9-fb61a71e03c3",
+      "name": "CRUD",
+      "persistSession": false,
+      "parallel": false,
+      "tests": [],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "80fc3025-dd2b-4e68-9eb2-c8bcd19d3a0f",
+      "name": "New Test",
+      "commands": [
+        {
+          "id": "81d8091d-fbd8-4eeb-9e28-b8d9ee2850b2",
+          "command": "open",
+          "target": "/",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "b771a951-9254-4286-8655-01d9991980a5",
+      "name": "Cadastro",
+      "commands": [
+        {
+          "id": "2b94ba1c-3fa8-4a71-a871-65fade2c3a38",
+          "command": "open",
+          "target": "http://localhost/acme-digital/cadastro.php",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "id=nome",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "dc64cf00-27cc-4865-9cee-0867b61bf63c",
+          "targets": [
+            [
+              "id=nome",
+              "id"
+            ],
+            [
+              "name=nome",
+              "name"
+            ],
+            [
+              "css=#nome",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='nome'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=nome",
+          "value": "davi de assis",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a7e3da60-660a-456d-801b-bd755f453ff8",
+          "targets": [
+            [
+              "id=nome",
+              "id"
+            ],
+            [
+              "name=nome",
+              "name"
+            ],
+            [
+              "css=#nome",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='nome'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=email-cadastro",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "295de7fd-87c2-4acf-a401-ac6756d926f5",
+          "targets": [
+            [
+              "id=email-cadastro",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email-cadastro",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email-cadastro'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=email-cadastro",
+          "value": "daviassis@gmail.com",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b9219eb5-3a1c-4088-af51-2b37659eb3b7",
+          "targets": [
+            [
+              "id=email-cadastro",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email-cadastro",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email-cadastro'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=senha-cadastro",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c45ead0b-6e52-4142-9602-6a555d1d19fc",
+          "targets": [
+            [
+              "id=senha-cadastro",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#senha-cadastro",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='senha-cadastro'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div[3]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=senha-cadastro",
+          "value": "123456",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "41b9eacf-45f4-4c3e-a1ca-13372e7af279",
+          "targets": [
+            [
+              "id=senha-cadastro",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#senha-cadastro",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='senha-cadastro'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div[3]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=confirmar-senha",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "aa67b797-b257-418a-882b-865f300b9e63",
+          "targets": [
+            [
+              "id=confirmar-senha",
+              "id"
+            ],
+            [
+              "name=confirmar_senha",
+              "name"
+            ],
+            [
+              "css=#confirmar-senha",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='confirmar-senha'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div[4]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=confirmar-senha",
+          "value": "123456",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "d8ee22ca-a0b5-4db9-a7e5-14b8f89b4a61",
+          "targets": [
+            [
+              "id=confirmar-senha",
+              "id"
+            ],
+            [
+              "name=confirmar_senha",
+              "name"
+            ],
+            [
+              "css=#confirmar-senha",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='confirmar-senha'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/div[4]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "open",
+          "target": "http://localhost/acme-digital/login.php",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4f860f14-e86e-484c-8ccb-34a64decd815",
+          "targets": [
+            [
+              "id=btn-cadastro",
+              "id"
+            ],
+            [
+              "css=#btn-cadastro",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='btn-cadastro'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-cadastro']/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Cadastrar')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deee9064-3dbb-4151-968b-17af071027ed",
+      "name": "login-certo",
+      "commands": [
+        {
+          "id": "35577dad-b6e1-4a60-98d9-140ab33ae4cc",
+          "command": "open",
+          "target": "http://localhost/acme-digital/login.php",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "id=email",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "89b744f4-e16b-49b2-95a4-04ff109cfa78",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=email",
+          "value": "daviassis@gmail.com",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "fc16bd0b-6ec6-45b7-aa96-7f5de02f3513",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=senha",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "17490366-6c8c-4b5c-9cf4-bc4079fa4fc2",
+          "targets": [
+            [
+              "id=senha",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#senha",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='senha'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=senha",
+          "value": "123456",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "58e481d6-4c1e-4e13-844d-1b1e4951b79f",
+          "targets": [
+            [
+              "id=senha",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#senha",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='senha'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=btn-login",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6c8affd9-4028-4339-a65c-fc00324c3487",
+          "targets": [
+            [
+              "id=btn-login",
+              "id"
+            ],
+            [
+              "css=#btn-login",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='btn-login'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Entrar')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=link-voltar",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a0d718bc-d032-4235-838a-4cba2b4d9db7",
+          "targets": [
+            [
+              "id=link-voltar",
+              "id"
+            ],
+            [
+              "linkText=Voltar ao login",
+              "linkText"
+            ],
+            [
+              "css=#link-voltar",
+              "css:finder"
+            ],
+            [
+              "xpath=(//a[contains(text(),'Voltar ao login')])[1]",
+              "xpath:link"
+            ],
+            [
+              "xpath=(//a[@id='link-voltar'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//a[contains(@href, 'login.php')])[1]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//a[contains(.,'Voltar ao login')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "501d114f-d05c-4cb4-9dea-5afba06be9fb",
+      "name": "login-erro",
+      "commands": [
+        {
+          "id": "0e0a69aa-f750-4aed-94c9-3dfb938a2b31",
+          "command": "open",
+          "target": "http://localhost/acme-digital/login.php",
+          "value": ""
+        },
+        {
+          "command": "click",
+          "target": "id=email",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "754deb39-fdd4-4ddb-9813-17ce14b9c04a",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=email",
+          "value": "fabio@email.moc",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c4a2e8b8-6b1c-4f7d-8099-108557875ae8",
+          "targets": [
+            [
+              "id=email",
+              "id"
+            ],
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=#email",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=senha",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "7b5c6528-ab31-4cdf-a78b-fd71a3ba0494",
+          "targets": [
+            [
+              "id=senha",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#senha",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='senha'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=senha",
+          "value": "123456",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6a2d7de8-b069-46ca-a308-02194db7434f",
+          "targets": [
+            [
+              "id=senha",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#senha",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='senha'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=btn-login",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "95f4fcf0-eecd-4f8b-8b01-dcb1e8a06638",
+          "targets": [
+            [
+              "id=btn-login",
+              "id"
+            ],
+            [
+              "css=#btn-login",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='btn-login'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Entrar')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "id=btn-login",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "cd7c3152-1ce2-4df6-9f66-4aefe5e2387c",
+          "targets": [
+            [
+              "id=btn-login",
+              "id"
+            ],
+            [
+              "css=#btn-login",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='btn-login'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='form-login']/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Entrar')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.swal2-confirm",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "100e8451-7acb-4770-af25-51554099e84f",
+          "targets": [
+            [
+              "css=.swal2-confirm",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button' and text()='OK'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//button[contains(.,'OK')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}
